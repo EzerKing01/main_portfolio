@@ -106,7 +106,10 @@ export const projects: ProjectItem[] = [
     shortDesc: "Luxury brand frontend built with React.",
     description: "A high-end e-commerce frontend showcasing luxury products with smooth animations, responsive design, and integrated payment gateway mockup. Built to demonstrate modern React practices and performance optimization.",
     techStack: ["React", "Tailwind CSS", "Framer Motion"],
-    images: ["/projects/kings-luxury-1.jpg", "/projects/kings-luxury-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop"
+    ],
     url: "https://kings-luxury-frontend.onrender.com"
   },
   {
@@ -114,39 +117,54 @@ export const projects: ProjectItem[] = [
     shortDesc: "Food ordering/restaurant website.",
     description: "A complete restaurant ordering platform with menu browsing, cart management, and order tracking. Features a clean UI and seamless user experience.",
     techStack: ["React", "Node.js", "MongoDB", "Tailwind"],
-    images: ["/projects/city-kitchen-1.jpg", "/projects/city-kitchen-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop"
+    ],
     url: "https://peachyfoods.infinityfree.me"
   },
   {
     name: "Doxa",
-    shortDesc: "Community-focused web application.",
-    description: "A platform for community engagement, events, and resources. Users can create profiles, join groups, and share content.",
+    shortDesc: "Website for Doxa church community.",
+    description: "A modern website for the Doxa church community, featuring sermon recordings, event calendars, donation integration, and a blog for spiritual content.",
     techStack: ["PHP", "MySQL", "Bootstrap"],
-    images: ["/projects/doxa-1.jpg", "/projects/doxa-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1438032005730-c779502df39b?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=400&h=300&fit=crop"
+    ],
     url: "http://doxa.infinityfree.me"
   },
   {
     name: "Posterongh",
-    shortDesc: "Digital poster/event management platform.",
-    description: "Create, manage, and promote events with digital posters. Users can upload posters, add event details, and share on social media.",
+    shortDesc: "Digital advertising platform for prostate health products.",
+    description: "A specialized advertising system for promoting prostate health solutions. Users can create targeted campaigns, track engagement, and manage digital posters.",
     techStack: ["PHP", "MySQL", "Bootstrap"],
-    images: ["/projects/posterongh-1.jpg", "/projects/posterongh-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=300&fit=crop"
+    ],
     url: "https://prosterongh.infinityfree.me"
   },
   {
     name: "UPSA Infrastructure",
-    shortDesc: "Infrastructure management system for UPSA.",
-    description: "A system to manage campus infrastructure assets, track maintenance requests, and generate reports for administrators.",
+    shortDesc: "Network infrastructure monitoring for campus switches.",
+    description: "A system that monitors all network switches on the UPSA campus. Provides real‑time status, alerts for downtime, and historical performance data for network administrators.",
     techStack: ["PHP", "MySQL", "Tailwind CSS"],
-    images: ["/projects/upsa-infra-1.jpg", "/projects/upsa-infra-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=400&h=300&fit=crop"
+    ],
     url: "https://upsa-infrastructure.infinityfree.me"
   },
   {
     name: "Campus Ticket",
-    shortDesc: "Ticketing system for campus events and services.",
-    description: "Students can request services and event tickets through an online portal. Admin dashboard for approval and management.",
+    shortDesc: "Ticketing system for staff to report issues.",
+    description: "A system that allows university staff to submit tickets for technical or facility problems. Includes admin dashboard for tracking, assignment, and resolution.",
     techStack: ["PHP", "MySQL", "Bootstrap"],
-    images: ["/projects/campus-ticket-1.jpg", "/projects/campus-ticket-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop"
+    ],
     url: "https://campus-ticket.infinityfree.me"
   },
   {
@@ -154,7 +172,10 @@ export const projects: ProjectItem[] = [
     shortDesc: "Website for a religious/community organization.",
     description: "A modern website for a church community, featuring sermons, events, and donation integration.",
     techStack: ["WordPress", "PHP", "CSS"],
-    images: ["/projects/streams-1.jpg", "/projects/streams-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1438032005730-c779502df39b?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=400&h=300&fit=crop"
+    ],
     url: "https://streamsoflivingwaters.infinityfree.me"
   },
   {
@@ -162,15 +183,21 @@ export const projects: ProjectItem[] = [
     shortDesc: "E-commerce platform for online shopping.",
     description: "An e-commerce store with product listings, cart, checkout, and payment simulation.",
     techStack: ["PHP", "MySQL", "Tailwind CSS"],
-    images: ["/projects/buy-easy-1.jpg", "/projects/buy-easy-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=300&fit=crop"
+    ],
     url: "http://babzco.infinityfree.me"
   },
   {
     name: "Linkup",
-    shortDesc: "Social networking / connection platform.",
-    description: "A social network for professionals to connect, share updates, and find collaborators.",
+    shortDesc: "Social networking platform to meet new people and vibe.",
+    description: "A modern social network that connects users based on interests. Features profiles, direct messaging, event creation, and community groups for genuine connections.",
     techStack: ["PHP", "MySQL", "Bootstrap"],
-    images: ["/projects/linkup-1.jpg", "/projects/linkup-2.jpg"],
+    images: [
+      "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=300&fit=crop"
+    ],
     url: "https://linkuplive.infinityfree.me"
   }
 ];
