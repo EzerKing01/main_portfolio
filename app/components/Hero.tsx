@@ -1,13 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { FaWhatsapp, FaLinkedin, FaEnvelope, FaGithub } from 'react-icons/fa';
 import { personalInfo } from '../data';
 
 export default function Hero() {
-  const [imgError, setImgError] = useState(false);
+  const [videoError, setVideoError] = useState(false);
 
   return (
     <section className="min-h-screen flex items-center justify-center bg-gray-50 dark:bg-gray-950 transition-colors">
@@ -83,7 +82,7 @@ export default function Hero() {
             </div>
           </motion.div>
 
-          {/* Right side: profile photo */}
+          {/* Right side: profile video */}
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -91,14 +90,15 @@ export default function Hero() {
             className="relative flex justify-center"
           >
             <div className="relative w-64 h-64 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl border-4 border-white dark:border-gray-700">
-              {!imgError ? (
-                <Image
-                  src="/profile.jpg"
-                  alt={personalInfo.name}
-                  fill
-                  className="object-cover"
-                  onError={() => setImgError(true)}
-                  priority
+              {!videoError ? (
+                <video
+                  src="/profile.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className="w-full h-full object-cover"
+                  onError={() => setVideoError(true)}
                 />
               ) : (
                 <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-blue-500 to-indigo-600 text-white text-6xl font-bold">
@@ -110,7 +110,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Abstract background shapes (subtle, behind everything) */}
+      {/* Abstract background shapes */}
       <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500 rounded-full opacity-10 blur-3xl animate-float"></div>
       <div className="absolute bottom-20 right-10 w-96 h-96 bg-indigo-600 rounded-full opacity-10 blur-3xl animate-float animation-delay-2000"></div>
     </section>
