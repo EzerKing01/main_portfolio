@@ -21,7 +21,9 @@ export default function Hero() {
             <h1 className="text-4xl md:text-6xl font-bold mb-4">
               <span className="text-gradient">{personalInfo.name.split(' ')[0]}</span>
               <br />
-              {personalInfo.name.split(' ').slice(1).join(' ')}
+              <span className="text-gray-900 dark:text-white">
+                {personalInfo.name.split(' ').slice(1).join(' ')}
+              </span>
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-6">
               Software Engineer | Full-Stack Developer
